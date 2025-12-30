@@ -36,7 +36,7 @@
                                 <a href="<?= site_url('geral/cadastrar_usuario') ?>" class="btn btn-primary btn-lg border-dark border-3 fw-bold">
                                     ➕ ADICIONAR ESCRA-- PARTICIPANTE
                                 </a>
-                            <a href="#" class="btn btn-success btn-lg border-dark border-3 fw-bold">
+                            <a href="<?= base_url()?>user/visualizar" class="btn btn-success btn-lg border-dark border-3 fw-bold">
                                 👁️ VER QUEM AINDA NÃO SURTOU
                             </a>
                         </div>

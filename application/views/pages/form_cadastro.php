@@ -49,7 +49,7 @@
                     </div>
 
                     <div class="d-flex gap-3 mt-5">
-                        <a href="<?php echo site_url('geral'); ?>" class="btn btn-outline-dark btn-lg border-3 fw-bold w-50">
+                        <a href="<?= base_url("geral/desistir") ?>" class="btn btn-outline-dark btn-lg border-3 fw-bold w-50">
                             DESISTIR (IMPOSSÍVEL)
                         </a>
                         <button type="submit" class="btn btn-danger btn-lg border-dark border-3 fw-bold w-50 shadow">

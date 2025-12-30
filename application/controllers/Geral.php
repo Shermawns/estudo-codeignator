@@ -18,4 +18,10 @@ class Geral extends CI_Controller {
 		$this->load->view('layout/footer');
 
 	}
+
+	public function desistir(){
+		$this->load->view('layout/header');
+		$this->load->view('pages/erro_desistir');
+		$this->load->view('layout/footer');
+	}
 }
